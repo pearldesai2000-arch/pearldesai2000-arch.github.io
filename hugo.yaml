@@ -9,23 +9,14 @@ params:
     enabled: true
     title: "Pearl Desai"
     subtitle: "Technical Writer | Markdown, Docs-as-Code & Structured Authoring"
-    imageUrl: "profile.jpg"
-    imageWidth: 150
-    imageHeight: 150
     buttons:
-      - name: Projects
-        url: "/projects/"
       - name: Samples
         url: "https://github.io"
-      - name: Resume
-        url: "/resume/"
   socialIcons:
     - name: github
       url: "https://github.com"
     - name: linkedin
       url: "https://linkedin.com"
-    - name: email
-      url: "mailto:your.email@example.com"
 
 menu:
   main:
@@ -35,9 +26,3 @@ menu:
     - name: Samples
       url: https://github.io
       weight: 20
-    - name: Projects
-      url: /projects/
-      weight: 30
-    - name: Resume
-      url: /resume/
-      weight: 40
